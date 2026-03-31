@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toggle de Tema -->
+    <div class="theme-toggle-container">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro/escuro">
+            <div class="toggle-slider"></div>
+        </button>
+    </div>
+
+    <main>
+        <header>
+            <h1>Quem está assistindo?</h1>
+            <p></p>
+        </header>
+
+        <section class="profiles" aria-label="Perfis de usuário">
+            <ul>
+                <li>
+                    <a href="catalogo/catalogo.html" onclick="selectProfile('Giovana', './assets/perfil1.png')">
+                        <article class="profile" role="button" tabindex="0" aria-label="Selecionar Perfil Giovana">
+                            <img src="./assets/perfil1.png" alt="Perfil Giovana">
+                            <h2>Giovana</h2>
+                        </article>
+                    </a>
+                </li>
+                <li>
+                    <a href="catalogo/catalogo.html" onclick="selectProfile('Julia', './assets/perfil2.png')">
+                        <article class="profile" role="button" tabindex="0" aria-label="Selecionar Perfil Julia">
+                            <img src="./assets/perfil2.png" alt="Perfil Julia">
+                            <h2>Julia</h2>
+                        </article>
+                    </a>
+                </li>
+                <li>
+                    <a href="catalogo/catalogo.html" onclick="selectProfile('Gizelle', './assets/st.jpg')">
+                        <article class="profile" role="button" tabindex="0" aria-label="Selecionar Perfil Gizelle">
+                            <img src="./assets/st.jpg" alt="Perfil Gizelle">
+                            <h2>Gizelle</h2>
+                        </article>
+                    </a>
+                </li>
+                <li>
+                    <a href="catalogo/catalogo.html" onclick="selectProfile('Neyton', './assets/neyton.png')">
+                        <article class="profile" role="button" tabindex="0" aria-label="Selecionar Perfil Neyton">
+                            <img src="./assets/neyton.png" alt="Perfil Neyton">
+                            <h2>Neyton</h2>
+                        </article>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Botão Gerenciar Perfis -->
+        <button class="manage-profiles">Gerenciar perfis</button>
+    </main>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
