@@ -86,11 +86,14 @@ O projeto foi desenvolvido para funcionar bem em diferentes dispositivos:
 * 📱 Tablets
 * 🖥️ Desktops
 
-## 📚 Sobre a Imersão
+## 📚 Imersão Front-end IA - Alura
 
-Este projeto foi desenvolvido durante a **Imersão Front-end com IA da Alura**, uma experiência prática focada em desenvolvimento web moderno.
+> "Começar do zero é o primeiro passo para ir além. Aprenda HTML, CSS e JavaScript em quatro aulas gratuitas e práticas, ao lado de especialistas que dominam o desenvolvimento moderno!"
 
-🔗 https://www.alura.com.br
+Este projeto foi desenvolvido como parte da **Imersão Front-end IA da Alura**, uma experiência educacional que combina aprendizado prático com IA.
+
+- 📖 [Saiba mais sobre a Imersão](https://www.alura.com.br)
+
 
 ## 💡 Aprendizados
 
