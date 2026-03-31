@@ -3,14 +3,14 @@
 🚀 **Veja o projeto rodando:**
 👉 https://giovanavellasco.github.io/imersao-front-ia/
 
----
+--
 
 ## 🎯 Sobre o Projeto
 
 Este é um projeto desenvolvido durante a **Imersão Front-end com IA da Alura**, utilizando HTML, CSS e JavaScript.
 Ele simula a interface da Netflix com funcionalidades interativas e foco em experiência do usuário.
 
----
+--
 
 ## ✨ Funcionalidades
 
@@ -22,7 +22,7 @@ Ele simula a interface da Netflix com funcionalidades interativas e foco em expe
 * ▶️ **Reprodução de trailers** via YouTube
 * 📱 **Design Responsivo** (mobile, tablet e desktop)
 
----
+--
 
 ## 🚀 Tecnologias Utilizadas
 
@@ -30,7 +30,7 @@ Ele simula a interface da Netflix com funcionalidades interativas e foco em expe
 * **CSS3** — Estilização e responsividade
 * **JavaScript** — Interatividade e lógica
 
----
+--
 
 ## 📂 Estrutura do Projeto
 
@@ -63,7 +63,7 @@ netflix/
 └── README.md
 ```
 
----
+--
 
 ## 📺 Catálogo Disponível
 
@@ -88,7 +88,7 @@ netflix/
 * Peaky Blinders
 * Wednesday
 
----
+--
 
 ## 📱 Responsividade
 
@@ -98,7 +98,7 @@ O projeto foi desenvolvido para funcionar bem em diferentes dispositivos:
 * 📱 Tablets
 * 🖥️ Desktops
 
----
+--
 
 ## 📚 Sobre a Imersão
 
@@ -106,7 +106,7 @@ Este projeto foi desenvolvido durante a **Imersão Front-end com IA da Alura**, 
 
 🔗 https://www.alura.com.br
 
----
+--
 
 ## 💡 Aprendizados
 
