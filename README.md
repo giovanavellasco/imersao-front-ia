@@ -1,102 +1,119 @@
 # 🎬 Imersão Front-end com IA
 
-Um projeto desenvolvido durante a **Imersão Front-end com IA da Alura**, com HTML, CSS e JavaScript, apresentando um catálogo interativo de séries e filmes.
+🚀 **Veja o projeto rodando:**
+👉 https://giovanavellasco.github.io/imersao-front-ia/
+
+---
 
 ## 🎯 Sobre o Projeto
 
-Este é um projeto educacional que simula a interface da Netflix, permitindo:
+Este é um projeto desenvolvido durante a **Imersão Front-end com IA da Alura**, utilizando HTML, CSS e JavaScript.
+Ele simula a interface da Netflix com funcionalidades interativas e foco em experiência do usuário.
 
-- 🎭 **Seleção de Perfis** com imagens personalizadas
-- 📺 **Catálogo Dinâmico** com séries e filmes
-- 🎨 **Dark/Light Mode** com toggle estilo iPhone
-- 💾 **Sincronização** de dados entre páginas via localStorage
-- 🎯 **Barras de Progresso** para série/filme em andamento
-- 📱 **Design Responsivo** para mobile, tablet e desktop
+---
+
+## ✨ Funcionalidades
+
+* 🎭 **Seleção de Perfis** com imagens personalizadas
+* 📺 **Catálogo Dinâmico** com séries e filmes
+* 🎨 **Dark/Light Mode** com toggle estilo iPhone
+* 💾 **Persistência de dados** com localStorage
+* 🎯 **Barras de Progresso** para conteúdos em andamento
+* ▶️ **Reprodução de trailers** via YouTube
+* 📱 **Design Responsivo** (mobile, tablet e desktop)
+
+---
 
 ## 🚀 Tecnologias Utilizadas
 
-- **HTML5** - Estrutura semântica
-- **CSS3** - Estilização e responsividade
-- **JavaScript** - Interatividade e lógica
+* **HTML5** — Estrutura semântica
+* **CSS3** — Estilização e responsividade
+* **JavaScript** — Interatividade e lógica
+
+---
 
 ## 📂 Estrutura do Projeto
 
 ```
 netflix/
-├── 📄 index.html                 # Página inicial (seleção de perfis)
-├── 📄 style.css                  # Estilos da página inicial
-├── 📁 js/
-│   └── index.js                  # Lógica de perfis
+├── index.html
+├── style.css
+├── js/
+│   └── index.js
 │
-├── 📁 catalogo/
-│   ├── 📄 catalogo.html          # Página do catálogo
-│   ├── 📄 catalogo.css           # Estilos do catálogo
-│   ├── 📁 js/
-│   │   ├── main.js               # Script principal
-│   │   ├── theme.js              # Gerenciamento de tema ✨
-│   │   ├── data.js               # Dados de filmes/séries
-│   │   ├── utils.js              # Funções utilitárias
-│   │   └── 📁 components/
-│   │       ├── Card.js           # Componente de card
-│   │       └── Carousel.js       # Componente de carrossel
+├── catalogo/
+│   ├── catalogo.html
+│   ├── catalogo.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── theme.js
+│   │   ├── data.js
+│   │   ├── utils.js
+│   │   └── components/
+│   │       ├── Card.js
+│   │       └── Carousel.js
 │   └── ...
 │
-├── 📁 assets/                    # Imagens dos perfis
-│   ├── perfil1.png               # Giovana
-│   ├── perfil2.png               # Julia
-│   ├── st.jpg                    # Gizelle
-│   └── neyton.png                # Neyton
+├── assets/
+│   ├── perfil1.png
+│   ├── perfil2.png
+│   ├── st.jpg
+│   └── neyton.png
 │
-└── 📄 README.md                  # Este arquivo
+└── README.md
 ```
+
+---
 
 ## 📺 Catálogo Disponível
 
-### Épicos (Filmes)
-- 🎬 Ilha do Medo 
-- 🎬 Gladiador 
-- 🎬 O Senhor dos Anéis
-- 🎬 Coração Valente
+### 🎬 Filmes
 
-### Séries
-- 🎭 Stranger Things 
-- 🎭 Gossip Girl
-- 🎭 Bridgerton
-- 🎭 Smallville 
+* Ilha do Medo
+* Gladiador
+* O Senhor dos Anéis
+* Coração Valente
 
-### Para Maratonar
-- 🎪 The Office 
-- 🎪 Breaking Bad 
-- 🎪 Peaky Blinders 
-- 🎪 Wednesday 
+### 🎭 Séries
 
-## 🎨 Funcionalidades
+* Stranger Things
+* Gossip Girl
+* Bridgerton
+* Smallville
 
-### Página Inicial
-- 4 perfis diferentes (Giovana, Julia, Gizelle, Neyton)
-- Seleção de perfil
-- Toggle de tema Dark/Light Mode
-- Design centrado e responsivo
+### 🎪 Para maratonar
 
-### Catálogo Interativo
-- Hover nos cards mostra detalhes
-- Reprodução de trailers do YouTube
-- Sistema de progresso de visualização
-- Classificação indicativa
-- Gêneros e informações de duração/temporadas
-- Toggle de tema Dark/Light Mode
+* The Office
+* Breaking Bad
+* Peaky Blinders
+* Wednesday
 
-### Responsividade
-Design adaptado para:
-- 📱 Celulares
-- 📱 Tablets 
-- 🖥️ Desktops 
+---
 
-## 📚 Imersão Front-end IA - Alura
+## 📱 Responsividade
 
-> "Começar do zero é o primeiro passo para ir além. Aprenda HTML, CSS e JavaScript em quatro aulas gratuitas e práticas, ao lado de especialistas que dominam o desenvolvimento moderno!"
+O projeto foi desenvolvido para funcionar bem em diferentes dispositivos:
 
-Este projeto foi desenvolvido como parte da **Imersão Front-end IA da Alura**, uma experiência educacional que combina aprendizado prático com IA.
+* 📱 Celulares
+* 📱 Tablets
+* 🖥️ Desktops
 
-- 📖 [Saiba mais sobre a Imersão](https://www.alura.com.br)
+---
 
+## 📚 Sobre a Imersão
+
+Este projeto foi desenvolvido durante a **Imersão Front-end com IA da Alura**, uma experiência prática focada em desenvolvimento web moderno.
+
+🔗 https://www.alura.com.br
+
+---
+
+## 💡 Aprendizados
+
+Durante o desenvolvimento, foram praticados:
+
+* Estruturação de páginas com HTML semântico
+* Estilização moderna com CSS
+* Manipulação do DOM com JavaScript
+* Organização de código em módulos
+* Criação de interfaces interativas
