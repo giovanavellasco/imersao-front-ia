@@ -1,7 +1,7 @@
 # 🎬 Imersão Front-end com IA
 
-🚀 **Veja o projeto rodando:**
-👉 https://giovanavellasco.github.io/imersao-front-ia/
+**Veja o projeto rodando:**
+https://giovanavellasco.github.io/imersao-front-ia/
 
 ## 🎯 Sobre o Projeto
 
@@ -10,13 +10,13 @@ Ele simula a interface da Netflix com funcionalidades interativas e foco em expe
 
 ## ✨ Funcionalidades
 
-* 🎭 **Seleção de Perfis** com imagens personalizadas
-* 📺 **Catálogo Dinâmico** com séries e filmes
-* 🎨 **Dark/Light Mode** com toggle estilo iPhone
-* 💾 **Persistência de dados** com localStorage
-* 🎯 **Barras de Progresso** para conteúdos em andamento
-* ▶️ **Reprodução de trailers** via YouTube
-* 📱 **Design Responsivo** (mobile, tablet e desktop)
+* Seleção de Perfis com imagens personalizadas
+* Catálogo Dinâmico com séries e filmes
+* Dark/Light Mode com toggle estilo iPhone
+* Persistência de dados com localStorage
+* Barras de Progresso para conteúdos em andamento
+* Reprodução de trailers via YouTube
+* Design Responsivo (mobile, tablet e desktop)
 
 ## 🚀 Tecnologias Utilizadas
 
@@ -82,9 +82,9 @@ netflix/
 
 O projeto foi desenvolvido para funcionar bem em diferentes dispositivos:
 
-* 📱 Celulares
-* 📱 Tablets
-* 🖥️ Desktops
+* Celulares
+* Tablets
+* Desktops
 
 ## 📚 Imersão Front-end IA - Alura
 
